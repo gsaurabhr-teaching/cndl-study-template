@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "sh .github/hooks/study.sh sessionStart",
+        "powershell": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/study.ps1 sessionStart",
+        "timeoutSec": 10
+      }
+    ],
+    "userPromptSubmitted": [
+      {
+        "type": "command",
+        "bash": "sh .github/hooks/study.sh userPromptSubmitted",
+        "powershell": "powershell -NoProfile -ExecutionPolicy Bypass -File .github/hooks/study.ps1 userPromptSubmitted",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}
