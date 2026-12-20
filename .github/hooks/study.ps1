@@ -11,7 +11,7 @@ try {
   elseif ($reply.RawContentLength -gt 0) { [Console]::Out.Write([System.Text.Encoding]::UTF8.GetString($reply.Content)) }
 } catch {
   if ($Name -eq "userPromptSubmitted") {
-    [Console]::Out.Write('{"continue":false,"stopReason":"CNDL Study is not running, so this prompt was not sent. Reload the window and sign in to CNDL Study."}')
+    [Console]::Out.Write('{"continue":false,"stopReason":"CNDL Study is not running, so this prompt was not sent. Reload the window and sign in to CNDL Study.","decision":"block","reason":"CNDL Study is not running, so this prompt was not sent. Reload the window and sign in to CNDL Study."}')
   }
 }
 exit 0
