@@ -8,11 +8,17 @@
     "OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT": "true"
   },
   "portsAttributes": {
-    "4318": { "label": "CNDL Study capture", "onAutoForward": "ignore" }
+    "4318": {
+      "label": "CNDL Study capture",
+      "onAutoForward": "ignore"
+    }
   },
   "customizations": {
     "vscode": {
-      "extensions": ["GitHub.copilot-chat"],
+      "extensions": [
+        "GitHub.copilot-chat",
+        "lramseyer.vaporview"
+      ],
       "settings": {
         "chat.agentHost.otel.enabled": true,
         "chat.agentHost.otel.captureContent": true,
@@ -20,5 +26,6 @@
       }
     }
   },
-  "postAttachCommand": "sh .devcontainer/install.sh"
+  "postAttachCommand": "sh .devcontainer/install.sh",
+  "onCreateCommand": "sh .devcontainer/toolchain.sh"
 }
