@@ -17,7 +17,8 @@
     "vscode": {
       "extensions": [
         "GitHub.copilot-chat",
-        "lramseyer.vaporview"
+        "lramseyer.vaporview",
+        "tomoki1207.pdf"
       ],
       "settings": {
         "chat.agentHost.otel.enabled": true,
